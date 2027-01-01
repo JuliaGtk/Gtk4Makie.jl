@@ -1,7 +1,5 @@
 # Gtk4Makie.jl
 
-**Note: Until a new version of GLMakie is installed (incorporating https://github.com/MakieOrg/Makie.jl/pull/5926/changes), Gtk4Makie users on Windows should pin GLFW at version 3.4.6 to avoid https://github.com/JuliaGtk/Gtk4Makie.jl/issues/28.**
-
 Interactive [Makie](https://github.com/JuliaPlots/Makie.jl) plots in [Gtk4](https://github.com/JuliaGtk/Gtk4.jl) windows.
 
 This package combines GTK's GtkGLArea and the GLMakie backend. Mouse and keyboard interactivity works just like in GLMakie's GLFW-based backend. There are two ways to draw GLMakie plots using Gtk4Makie:
